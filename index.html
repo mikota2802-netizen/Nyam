@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор мудрости ЭТО Я СЛЕЛАЛА РАДА Я КРУТАЯ БАБУГКА и все кому я езе покажу этот скйт ПРИВЕТ</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #e0f7fa; /* Очень спокойный фон */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            margin-bottom: 20px;
+        }
+
+        #predictionText {
+            font-size: 24px;
+            color: #00796b;
+            min-height: 3em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        button {
+            background-color: #004d40;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #00382e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Кнопка хорошего настроения :D</h1>
+        <p>Нажми кнопку, чтобы получить свою мудрую мысль на сегодня:</p>
+        <div id="predictionText">
+            <!-- Здесь появится текст предсказания -->
+        </div>
+    </div>
+    
+    <button onclick="generatePrediction()">Получить предсказание</button>
+
+    <script>
+        const predictions = [
+            "Седня обязательно произойдет что-то хорошее.",
+            "Завтра будет классный дерь",
+            "Все твои мечты скоро начнут сбыввттся",
+            "В хтом году жизнл станет лучше",
+            "Скоро у тебя появится куча деняг.",
+            "Удача ждет тебя",
+            "Люди замеьяь тебя и твои таланты"
+        ];
+
+        function generatePrediction() {
+            const randomIndex = Math.floor(Math.random() * predictions.length);
+            const prediction = predictions[randomIndex];
+            document.getElementById('predictionText').innerText = prediction;
+        }
+    </script>
+
+</body>
+</html>
